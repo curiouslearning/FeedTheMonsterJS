@@ -1,5 +1,21 @@
 
 
+## [1.9.0](https://github.com/curiouslearning/FeedTheMonsterJS/compare/1.8.0...1.9.0) (2026-12-17)
+
+
+### Features
+
+* Updated Assessment Embedded package with Pashto Assessment ([f4dd80f](https://github.com/curiouslearning/FeedTheMonsterJS/commit/f4dd80fcf224b96b0309b48c0942b479c51b2757))
+
+
+### Bug Fixes
+
+* Added handling for mini-game pause handling (FM-1016) ([53ec95b](https://github.com/curiouslearning/FeedTheMonsterJS/commit/53ec95b126b61fc37e872a0170f3e3a62ba43abd))
+* Handle the timing of mini game event and rive monster animation (FM-1012). ([c560ab0](https://github.com/curiouslearning/FeedTheMonsterJS/commit/c560ab0465f8aa8a8fdda53b87ddab886d451c04))
+* revert appVersion camelcase to snakecase and bumped the core version ([559ba5e](https://github.com/curiouslearning/FeedTheMonsterJS/commit/559ba5e7d63cd9a20710760661a4130877c5bd9c))
+* sync package-lock.json with package.json ([c5ddcdf](https://github.com/curiouslearning/FeedTheMonsterJS/commit/c5ddcdf0dc993bd2c7b36852d35c889cc6163742))
+* Testcase fixed with camelCase appVersion ([82405c1](https://github.com/curiouslearning/FeedTheMonsterJS/commit/82405c1a2d5c94d995198a3779e18f7e49baf35b))
+
 ## [1.8.0](https://github.com/curiouslearning/FeedTheMonsterJS/compare/1.6.4...1.8.0) (2026-08-19)
 
 
